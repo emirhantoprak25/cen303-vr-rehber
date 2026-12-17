@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self' https://hn.algolia.com; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="VRehber: VR gözlüklerini tanıtan, karşılaştıran ve Meta Quest 3 tarayıcısında WebXR ile VR ve AR deneyimi sunan dergi tadında rehber.">
+  <meta name="theme-color" content="#f4efe6">
+  <title>VRehber | Sanal Gerçeklik Gözlük Rehberi</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema-erken.js"></script>
+  <script src="js/ortak.js" defer></script>
+  <script src="js/anasayfa.js" defer></script>
+  <script src="js/oneri-testi.js" defer></script>
+  <script src="js/vr.js" defer></script>
+</head>
+<body>
+  <a class="atla-baglantisi" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-ust">
+    <div class="ust-serit">
+      <div class="kapsayici ust-serit-ic">
+        <span>Sayı 01 · Aralık 2026</span>
+        <span>Sanal gerçeklik eki</span>
+      </div>
+    </div>
+    <div class="kapsayici ust-ic">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="VRehber logosu: kırmızı kare içinde VR gözlük simgesi" width="36" height="36">
+        <span class="logo-yazi">VR<em>ehber</em></span>
+      </a>
+      <nav class="ana-nav" aria-label="Ana menü">
+        <ul class="nav-menu" id="anaMenu">
+          <li><a href="index.html" aria-current="page">Ana Sayfa</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="karsilastir.html">Karşılaştır</a></li>
+          <li><a href="haberler.html">Haberler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="ust-araclar">
+        <button class="ikon-dugme" id="questDugme" type="button" aria-pressed="false">
+          <span aria-hidden="true">Q</span><span class="dugme-etiketi">Quest modu</span>
+        </button>
+        <button class="ikon-dugme" id="temaDugme" type="button" aria-pressed="false">
+          <span aria-hidden="true">☾</span><span class="dugme-etiketi">Gece modu</span>
+        </button>
+        <button class="menu-dugme" id="menuDugme" type="button" aria-expanded="false" aria-controls="anaMenu" aria-label="Menüyü aç">
+          <span class="menu-cizgi" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="hero" aria-labelledby="heroBaslik">
+      <div class="kapsayici hero-izgara">
+        <div class="hero-metin">
+          <p class="ust-baslik">Kapak konusu</p>
+          <h1 id="heroBaslik">Doğru VR gözlüğünü bul, <em>sonra içine gir.</em></h1>
+          <p class="hero-aciklama giris-harfi">Dokuz popüler gözlüğü inceledik, yan yana koyduk ve ölçtük. Bu sayfayı Meta Quest 3 tarayıcısında açarsan tek tuşla sanal sahneye, hatta kendi odanda artırılmış gerçekliğe geçebilirsin.</p>
+          <div class="dugme-grubu">
+            <a class="dugme dugme-birincil" href="katalog.html">Kataloğu oku</a>
+            <a class="dugme dugme-ikincil" href="#oneriTesti">Bana uygun olanı bul</a>
+          </div>
+        </div>
+        <figure class="hero-sahne" id="heroSahne">
+          <div class="hero-suzulme">
+            <img class="hero-gozluk" src="img/hero-gozluk.svg" alt="Mürekkeple çizilmiş, ortasından kırmızı şerit geçen, ön yüzünde iki kamerası olan VR gözlük" width="400" height="260">
+          </div>
+          <figcaption><span>Şekil 1.</span> Kablosuz bir VR gözlüğün anatomisi.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="bolum" aria-labelledby="ozellikBaslik">
+      <div class="kapsayici">
+        <h2 id="ozellikBaslik" class="cizgili-baslik">Bu sayıda</h2>
+        <div class="ozellik-izgara">
+          <article class="ozellik-karti">
+            <span class="ozellik-no" aria-hidden="true">01</span>
+            <h3>Filtrelenebilir katalog</h3>
+            <p>Gözlükleri ada, türe ve favorilere göre ara; fiyat, yıl ya da ağırlığa göre sırala.</p>
+          </article>
+          <article class="ozellik-karti">
+            <span class="ozellik-no" aria-hidden="true">02</span>
+            <h3>Yan yana karşılaştırma</h3>
+            <p>İki modeli seç, hangisinin daha hafif, daha keskin ya da daha uygun olduğunu gör.</p>
+          </article>
+          <article class="ozellik-karti">
+            <span class="ozellik-no" aria-hidden="true">03</span>
+            <h3>VR ve yapay zekâ gündemi</h3>
+            <p>Hacker News üzerinden VR, WebXR ve yapay zekâ başlıklarını canlı takip et.</p>
+          </article>
+          <article class="ozellik-karti">
+            <span class="ozellik-no" aria-hidden="true">04</span>
+            <h3>Quest 3 için dizildi</h3>
+            <p>Quest tarayıcısı algılanınca yazılar büyür, düğmeler kumanda ışınıyla kolay seçilir.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum bolum-vurgulu" aria-labelledby="oneCikanBaslik">
+      <div class="kapsayici">
+        <div class="bolum-ust">
+          <h2 id="oneCikanBaslik" class="cizgili-baslik">Editörün seçtikleri</h2>
+          <a class="metin-baglanti" href="katalog.html">Tüm katalog →</a>
+        </div>
+        <div class="durum" id="oneCikanDurum" role="status" aria-live="polite" hidden></div>
+        <div class="kart-izgara" id="oneCikanListe"></div>
+      </div>
+    </section>
+
+    <section class="bolum" id="oneriTesti" aria-labelledby="testBaslik">
+      <div class="kapsayici test-izgara">
+        <div class="test-giris">
+          <p class="ust-baslik">Okur testi</p>
+          <h2 id="testBaslik">Sana hangi gözlük uygun?</h2>
+          <p>Dört soruyu yanıtla; katalogdaki dokuz gözlük senin yanıtlarına göre puanlansın ve en uygun üçü gerekçeleriyle listelensin. Yanıtların bu tarayıcıda saklanır.</p>
+        </div>
+        <form class="test-formu" id="testFormu">
+          <fieldset class="soru">
+            <legend>1. Bütçen ne kadar?</legend>
+            <label class="secenek"><input type="radio" name="butce" value="400" required> 400 $ altı</label>
+            <label class="secenek"><input type="radio" name="butce" value="700"> 400–700 $</label>
+            <label class="secenek"><input type="radio" name="butce" value="1200"> 700–1200 $</label>
+            <label class="secenek"><input type="radio" name="butce" value="100000"> Sınır yok</label>
+          </fieldset>
+          <fieldset class="soru">
+            <legend>2. Gözlüğü en çok ne için kullanacaksın?</legend>
+            <label class="secenek"><input type="radio" name="amac" value="oyun" required> Oyun oynamak</label>
+            <label class="secenek"><input type="radio" name="amac" value="karma"> Odamda karma gerçeklik</label>
+            <label class="secenek"><input type="radio" name="amac" value="simulasyon"> Uçuş / yarış simülasyonu</label>
+            <label class="secenek"><input type="radio" name="amac" value="uretkenlik"> Film ve üretkenlik</label>
+          </fieldset>
+          <fieldset class="soru">
+            <legend>3. Neye bağlayacaksın?</legend>
+            <label class="secenek"><input type="radio" name="baglanti" value="kablosuz" required> Hiçbir şeye, kablosuz olsun</label>
+            <label class="secenek"><input type="radio" name="baglanti" value="pc"> Oyun bilgisayarıma</label>
+            <label class="secenek"><input type="radio" name="baglanti" value="ps5"> PlayStation 5'ime</label>
+          </fieldset>
+          <fieldset class="soru">
+            <legend>4. Senin için en önemlisi ne?</legend>
+            <label class="secenek"><input type="radio" name="oncelik" value="hafiflik" required> Hafiflik ve konfor</label>
+            <label class="secenek"><input type="radio" name="oncelik" value="goruntu"> Görüntü keskinliği</label>
+            <label class="secenek"><input type="radio" name="oncelik" value="akicilik"> Akıcılık (yüksek Hz)</label>
+            <label class="secenek"><input type="radio" name="oncelik" value="fiyat"> En uygun fiyat</label>
+          </fieldset>
+          <p class="hata-mesaji" id="testHata" role="alert"></p>
+          <div class="dugme-grubu">
+            <button class="dugme dugme-birincil" type="submit">Önerimi göster</button>
+            <button class="dugme dugme-ikincil" type="reset">Temizle</button>
+          </div>
+        </form>
+        <div class="test-sonucu" id="testSonucu" tabindex="-1" hidden>
+          <h3>Sana önerilerimiz</h3>
+          <ol class="oneri-listesi" id="oneriListesi"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum vr-bolumu" id="vrBolumu" aria-labelledby="vrBaslik">
+      <div class="kapsayici vr-izgara">
+        <div class="vr-metin">
+          <p class="ust-baslik">Deneyim</p>
+          <h2 id="vrBaslik">VR'da ya da odanda gez</h2>
+          <p>Bu bölüm tarayıcının kendi <strong>WebXR</strong> özelliğini kullanır; hiçbir kütüphane yoktur, sahne doğrudan WebGL ile çizilir.</p>
+          <ol class="adim-listesi">
+            <li>Siteyi Meta Quest 3'teki tarayıcıda aç.</li>
+            <li><strong>VR'a Gir</strong> ile sanal odaya, <strong>AR'da Gör</strong> ile kendi odana geç.</li>
+            <li>Kumandanı doğrult: ışın nereyi gösterdiğini çizer. Tetiğe basınca renkler değişir.</li>
+            <li>Çıkmak için Meta düğmesine bas ya da sayfadaki düğmeyi kullan.</li>
+          </ol>
+          <div class="dugme-grubu">
+            <button class="dugme dugme-birincil dugme-buyuk" id="vrGirisDugmesi" type="button" disabled>VR'a Gir</button>
+            <button class="dugme dugme-ikincil dugme-buyuk" id="arGirisDugmesi" type="button" disabled>AR'da Gör</button>
+          </div>
+          <p class="vr-durum" id="vrDurum" role="status" aria-live="polite">VR desteği kontrol ediliyor…</p>
+        </div>
+        <figure class="vr-onizleme">
+          <canvas id="vrTuvali" role="img" aria-label="Dönen bir VR gözlük modeli ve çevresinde süzülen küplerden oluşan üç boyutlu sahne önizlemesi"></canvas>
+          <figcaption>
+            <span><span class="sekil-no">Şekil 2.</span> Sahnenin masaüstü önizlemesi.</span>
+            <button class="metin-dugme" id="renkDegistirDugmesi" type="button">Renkleri değiştir</button>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-alt">
+    <div class="kapsayici alt-izgara">
+      <p><strong>VRehber</strong> · CEN303 Web Mobil Programlama final projesi · <span id="yil">2026</span></p>
+      <p class="soluk">Gözlük bilgileri yaklaşık değerlerdir; satın almadan önce üreticinin sitesini kontrol edin.</p>
+    </div>
+  </footer>
+</body>
+</html>

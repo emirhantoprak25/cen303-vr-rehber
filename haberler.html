@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self' https://hn.algolia.com; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Hacker News API ile VR, WebXR ve yapay zekâ hakkındaki güncel haber başlıkları.">
+  <meta name="theme-color" content="#f4efe6">
+  <title>VR ve Yapay Zekâ Haberleri | VRehber</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema-erken.js"></script>
+  <script src="js/ortak.js" defer></script>
+  <script src="js/haberler.js" defer></script>
+</head>
+<body>
+  <a class="atla-baglantisi" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-ust">
+    <div class="ust-serit">
+      <div class="kapsayici ust-serit-ic">
+        <span>Sayı 01 · Aralık 2026</span>
+        <span>Sanal gerçeklik eki</span>
+      </div>
+    </div>
+    <div class="kapsayici ust-ic">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="VRehber logosu: kırmızı kare içinde VR gözlük simgesi" width="36" height="36">
+        <span class="logo-yazi">VR<em>ehber</em></span>
+      </a>
+      <nav class="ana-nav" aria-label="Ana menü">
+        <ul class="nav-menu" id="anaMenu">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="karsilastir.html">Karşılaştır</a></li>
+          <li><a href="haberler.html" aria-current="page">Haberler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="ust-araclar">
+        <button class="ikon-dugme" id="questDugme" type="button" aria-pressed="false">
+          <span aria-hidden="true">Q</span><span class="dugme-etiketi">Quest modu</span>
+        </button>
+        <button class="ikon-dugme" id="temaDugme" type="button" aria-pressed="false">
+          <span aria-hidden="true">☾</span><span class="dugme-etiketi">Gece modu</span>
+        </button>
+        <button class="menu-dugme" id="menuDugme" type="button" aria-expanded="false" aria-controls="anaMenu" aria-label="Menüyü aç">
+          <span class="menu-cizgi" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="sayfa-basi" aria-labelledby="sayfaBaslik">
+      <div class="kapsayici">
+        <p class="ust-baslik">Haberler</p>
+        <h1 id="sayfaBaslik">VR ve yapay zekâ gündemi</h1>
+        <p>Başlıklar <a href="https://hn.algolia.com/api" rel="noopener noreferrer" target="_blank">Hacker News arama API'sinden</a> canlı çekilir (İngilizce). Seçtiğin konu bir sonraki ziyarette hatırlanır.</p>
+      </div>
+    </section>
+
+    <section class="bolum bolum-sikisik" aria-label="Haber listesi">
+      <div class="kapsayici">
+        <div class="konu-sekmeleri" id="konuSekmeleri" role="group" aria-label="Haber konusu"></div>
+        <div class="form-alani haber-suzgeci">
+          <label for="haberSuzgeci">Gelen başlıklarda ara</label>
+          <input type="search" id="haberSuzgeci" placeholder="Ör. headset, Apple, browser…" autocomplete="off">
+        </div>
+        <div class="durum" id="haberDurum" role="status" aria-live="polite" hidden></div>
+        <h2 class="gorsel-gizli">Haber başlıkları</h2>
+        <ol class="haber-listesi" id="haberListesi"></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-alt">
+    <div class="kapsayici alt-izgara">
+      <p><strong>VRehber</strong> · CEN303 Web Mobil Programlama final projesi · <span id="yil">2026</span></p>
+      <p class="soluk">Gözlük bilgileri yaklaşık değerlerdir; satın almadan önce üreticinin sitesini kontrol edin.</p>
+    </div>
+  </footer>
+</body>
+</html>

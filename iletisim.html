@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self' https://hn.algolia.com; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="VRehber ile iletişime geçin: gözlük önerisi isteyin, hata bildirin ya da öneride bulunun.">
+  <meta name="theme-color" content="#f4efe6">
+  <title>İletişim | VRehber</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema-erken.js"></script>
+  <script src="js/ortak.js" defer></script>
+  <script src="js/iletisim.js" defer></script>
+</head>
+<body>
+  <a class="atla-baglantisi" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-ust">
+    <div class="ust-serit">
+      <div class="kapsayici ust-serit-ic">
+        <span>Sayı 01 · Aralık 2026</span>
+        <span>Sanal gerçeklik eki</span>
+      </div>
+    </div>
+    <div class="kapsayici ust-ic">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="VRehber logosu: kırmızı kare içinde VR gözlük simgesi" width="36" height="36">
+        <span class="logo-yazi">VR<em>ehber</em></span>
+      </a>
+      <nav class="ana-nav" aria-label="Ana menü">
+        <ul class="nav-menu" id="anaMenu">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="karsilastir.html">Karşılaştır</a></li>
+          <li><a href="haberler.html">Haberler</a></li>
+          <li><a href="iletisim.html" aria-current="page">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="ust-araclar">
+        <button class="ikon-dugme" id="questDugme" type="button" aria-pressed="false">
+          <span aria-hidden="true">Q</span><span class="dugme-etiketi">Quest modu</span>
+        </button>
+        <button class="ikon-dugme" id="temaDugme" type="button" aria-pressed="false">
+          <span aria-hidden="true">☾</span><span class="dugme-etiketi">Gece modu</span>
+        </button>
+        <button class="menu-dugme" id="menuDugme" type="button" aria-expanded="false" aria-controls="anaMenu" aria-label="Menüyü aç">
+          <span class="menu-cizgi" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="sayfa-basi" aria-labelledby="sayfaBaslik">
+      <div class="kapsayici">
+        <p class="ust-baslik">İletişim</p>
+        <h1 id="sayfaBaslik">Bize yaz</h1>
+        <p>Hangi gözlüğün sana uygun olduğunu soramadın mı? Formu doldur. Yazdıkların taslak olarak saklanır, sayfayı kapatsan da kaybolmaz.</p>
+      </div>
+    </section>
+
+    <section class="bolum bolum-sikisik" aria-label="İletişim formu ve sık sorulan sorular">
+      <div class="kapsayici iletisim-izgara">
+        <form class="kart iletisim-formu" id="iletisimFormu">
+          <div class="taslak-bilgisi" id="taslakBilgisi" hidden>
+            <p>Kaydedilmiş taslağın geri yüklendi.</p>
+            <button class="metin-dugme" id="taslakSil" type="button">Taslağı sil</button>
+          </div>
+
+          <div class="form-alani">
+            <label for="adSoyad">Ad soyad <span class="zorunlu" aria-hidden="true">*</span></label>
+            <input type="text" id="adSoyad" name="adSoyad" required minlength="3" maxlength="60" autocomplete="name" aria-describedby="adSoyadHata">
+            <span class="hata-mesaji" id="adSoyadHata"></span>
+          </div>
+
+          <div class="form-alani">
+            <label for="eposta">E-posta <span class="zorunlu" aria-hidden="true">*</span></label>
+            <input type="email" id="eposta" name="eposta" required maxlength="100" autocomplete="email" placeholder="ad@ornek.com" aria-describedby="epostaHata">
+            <span class="hata-mesaji" id="epostaHata"></span>
+          </div>
+
+          <div class="form-alani">
+            <label for="konu">Konu <span class="zorunlu" aria-hidden="true">*</span></label>
+            <select id="konu" name="konu" required aria-describedby="konuHata">
+              <option value="">Bir konu seç</option>
+              <option value="oneri">Gözlük önerisi istiyorum</option>
+              <option value="hata">Sitede hata buldum</option>
+              <option value="veri">Gözlük bilgisi yanlış / eksik</option>
+              <option value="diger">Diğer</option>
+            </select>
+            <span class="hata-mesaji" id="konuHata"></span>
+          </div>
+
+          <div class="form-alani">
+            <label for="mesaj">Mesaj <span class="zorunlu" aria-hidden="true">*</span></label>
+            <textarea id="mesaj" name="mesaj" rows="6" required minlength="20" maxlength="500" aria-describedby="mesajSayac mesajHata"></textarea>
+            <span class="karakter-sayaci" id="mesajSayac">0 / 500</span>
+            <span class="hata-mesaji" id="mesajHata"></span>
+          </div>
+
+          <div class="form-alani">
+            <label class="onay-kutusu">
+              <input type="checkbox" id="onay" name="onay" required aria-describedby="onayHata">
+              <span>Bilgilerimin yalnızca bu mesaja yanıt vermek için kullanılacağını kabul ediyorum.</span>
+            </label>
+            <span class="hata-mesaji" id="onayHata"></span>
+          </div>
+
+          <button class="dugme dugme-birincil dugme-buyuk" type="submit">Gönder</button>
+          <div class="form-sonucu" id="formSonucu" role="status" aria-live="polite" tabindex="-1" hidden></div>
+        </form>
+
+        <aside class="sss" aria-labelledby="sssBaslik">
+          <h2 id="sssBaslik">Sık sorulan sorular</h2>
+          <details class="kart">
+            <summary>Siteyi Quest 3'te nasıl açarım?</summary>
+            <p>Gözlükte <strong>Tarayıcı</strong> uygulamasını aç, adres çubuğuna sitenin adresini yaz. Quest tarayıcısı algılanınca Quest modu kendiliğinden açılır.</p>
+          </details>
+          <details class="kart">
+            <summary>“VR'a Gir” düğmesi neden pasif?</summary>
+            <p>WebXR yalnızca destekleyen tarayıcılarda ve HTTPS üzerinden çalışır. Bilgisayarda düğme pasif kalabilir; sahnenin önizlemesi yine görünür.</p>
+          </details>
+          <details class="kart">
+            <summary>Favorilerim nerede saklanıyor?</summary>
+            <p>Favoriler, tema tercihi ve form taslağı yalnızca senin tarayıcında (localStorage) tutulur; hiçbir sunucuya gönderilmez.</p>
+          </details>
+          <details class="kart">
+            <summary>Mesajım gerçekten gönderiliyor mu?</summary>
+            <p>Bu bir ders projesi olduğu için arka uç sunucusu yok. Form doğrulanır ve onay mesajı gösterilir, ancak mesaj bir yere iletilmez.</p>
+          </details>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-alt">
+    <div class="kapsayici alt-izgara">
+      <p><strong>VRehber</strong> · CEN303 Web Mobil Programlama final projesi · <span id="yil">2026</span></p>
+      <p class="soluk">Gözlük bilgileri yaklaşık değerlerdir; satın almadan önce üreticinin sitesini kontrol edin.</p>
+    </div>
+  </footer>
+</body>
+</html>
