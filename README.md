@@ -1,9 +1,9 @@
 # VRehber: Sanal Gerçeklik Gözlük Rehberi
 
-- **Canlı site:** https://KULLANICI-ADI.github.io/cen303-vr-rehber/ *(yayına alınca güncellenecek)*
-- **GitHub deposu:** https://github.com/KULLANICI-ADI/cen303-vr-rehber *(güncellenecek)*
+- **Canlı site:** https://emirhantoprak25.github.io/cen303-vr-rehber/
+- **GitHub deposu:** https://github.com/emirhantoprak25/cen303-vr-rehber
 - **Ders:** CEN303 Web Mobil Programlama, Final Projesi (bireysel)
-- **Öğrenci:** AD SOYAD, ÖĞRENCİ NO
+- **Öğrenci:** Emirhan Toprak, ÖĞRENCİ NO
 
 ## Sitenin amacı
 
